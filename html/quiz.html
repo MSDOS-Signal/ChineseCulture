@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>问答答题 - 中华优秀传统文化</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-yin-yang"></i>
+                <span>中华文化</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a href="knowledge.html" class="nav-link">知识普及</a>
+                </li>
+                <li class="nav-item">
+                    <a href="quiz.html" class="nav-link active">问答答题</a>
+                </li>
+                <li class="nav-item">
+                    <a href="checkin.html" class="nav-link">签到积分</a>
+                </li>
+
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 问答答题区域 -->
+    <section id="quiz" class="quiz-section" style="margin-top: 70px; min-height: calc(100vh - 70px);">
+        <div class="container">
+            <h2 class="section-title">问答答题</h2>
+            <div class="decorative-border">
+                <div class="border-left"></div>
+                <div class="border-center">
+                    <i class="fas fa-question-circle"></i>
+                </div>
+                <div class="border-right"></div>
+            </div>
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <div class="quiz-progress">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <span class="progress-text" id="progress-text">1 / 10</span>
+                    </div>
+                    <div class="quiz-score">
+                        <i class="fas fa-star"></i>
+                        <span id="current-score">0</span>
+                    </div>
+                </div>
+                <div class="quiz-content">
+                    <div class="question-card" id="question-card">
+                        <h3 class="question-title" id="question-title">题目加载中...</h3>
+                        <div class="options-container" id="options-container">
+                            <!-- 选项将通过JavaScript动态生成 -->
+                        </div>
+                    </div>
+                </div>
+                <div class="quiz-controls">
+                    <button class="quiz-btn prev-btn" id="prev-btn" onclick="previousQuestion()" disabled>
+                        <i class="fas fa-chevron-left"></i>
+                        上一题
+                    </button>
+                    <button class="quiz-btn next-btn" id="next-btn" onclick="nextQuestion()">
+                        下一题
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>中华文化</h3>
+                    <p>传承千年智慧，弘扬民族精神</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <ul>
+                        <li><a href="knowledge.html"></a></li>
+                        <li><a href="quiz.html"></a></li>
+                        <li><a href="checkin.html"></a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="knowledge.html">知识普及</a></li>
+                        <li><a href="quiz.html">问答答题</a></li>
+                        <li><a href="checkin.html">签到积分</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 中华优秀传统文化网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/quiz.js"></script>
+    <script src="../js/animations.js"></script>
+</body>
+</html>

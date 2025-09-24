@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>知识普及 - 中华优秀传统文化</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-yin-yang"></i>
+                <span>中华文化</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a href="knowledge.html" class="nav-link active">知识普及</a>
+                </li>
+                <li class="nav-item">
+                    <a href="quiz.html" class="nav-link">问答答题</a>
+                </li>
+                <li class="nav-item">
+                    <a href="checkin.html" class="nav-link">签到积分</a>
+                </li>
+
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 知识普及区域 -->
+    <section id="knowledge" class="knowledge-section" style="margin-top: 70px;">
+        <div class="container">
+            <h2 class="section-title">知识普及</h2>
+            <div class="decorative-border">
+                <div class="border-left"></div>
+                <div class="border-center">
+                    <i class="fas fa-scroll"></i>
+                </div>
+                <div class="border-right"></div>
+            </div>
+            <div class="knowledge-tabs">
+                <button class="tab-btn active" onclick="showTab('history')">历史文化</button>
+                <button class="tab-btn" onclick="showTab('literature')">文学艺术</button>
+                <button class="tab-btn" onclick="showTab('philosophy')">哲学思想</button>
+                <button class="tab-btn" onclick="showTab('festivals')">传统节日</button>
+            </div>
+            <div class="tab-content">
+                <div id="history" class="tab-panel active">
+                    <div class="knowledge-grid">
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/history1.png" alt="古代建筑">
+                            </div>
+                            <div class="card-content">
+                                <h3>古代建筑艺术</h3>
+                                <p>中国古代建筑以其独特的木结构体系、精美的装饰艺术和和谐的空间布局闻名于世。从故宫的宏伟到苏州园林的精巧，每一座建筑都承载着深厚的文化内涵。</p>
+                                <div class="card-tags">
+                                    <span class="tag">建筑</span>
+                                    <span class="tag">艺术</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/history2.png" alt="青铜器">
+                            </div>
+                            <div class="card-content">
+                                <h3>青铜器文化</h3>
+                                <p>青铜器是中华文明的重要象征，体现了古代工匠的精湛技艺和深厚的文化内涵。从司母戊鼎到四羊方尊，每一件青铜器都是历史的见证。</p>
+                                <div class="card-tags">
+                                    <span class="tag">青铜器</span>
+                                    <span class="tag">工艺</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/history3.png" alt="丝绸之路">
+                            </div>
+                            <div class="card-content">
+                                <h3>丝绸之路</h3>
+                                <p>丝绸之路是古代连接中国与欧洲的重要贸易通道，促进了东西方文化交流。这条古老的商路不仅运输商品，更传播了文化、宗教和思想。</p>
+                                <div class="card-tags">
+                                    <span class="tag">贸易</span>
+                                    <span class="tag">交流</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/history4.png" alt="长城">
+                            </div>
+                            <div class="card-content">
+                                <h3>万里长城</h3>
+                                <p>长城是中华民族的象征，体现了古代中国人民的智慧和坚韧。这座伟大的建筑不仅是军事防御工程，更是中华文明的重要标志。</p>
+                                <div class="card-tags">
+                                    <span class="tag">长城</span>
+                                    <span class="tag">防御</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="literature" class="tab-panel">
+                    <div class="knowledge-grid">
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/literature1.png" alt="诗词">
+                            </div>
+                            <div class="card-content">
+                                <h3>古典诗词</h3>
+                                <p>唐诗宋词是中国文学的瑰宝，以其优美的语言、深刻的思想和丰富的情感表达着古人的智慧。从李白的豪放到苏轼的旷达，每一首诗都是心灵的写照。</p>
+                                <div class="card-tags">
+                                    <span class="tag">诗词</span>
+                                    <span class="tag">文学</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/literature2.png" alt="书法">
+                            </div>
+                            <div class="card-content">
+                                <h3>书法艺术</h3>
+                                <p>中国书法是独特的艺术形式，通过笔墨的运用表达情感，体现了中华文化的审美追求。从王羲之的《兰亭序》到颜真卿的楷书，每一笔都蕴含着深厚的文化内涵。</p>
+                                <div class="card-tags">
+                                    <span class="tag">书法</span>
+                                    <span class="tag">艺术</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/literature3.png" alt="戏曲">
+                            </div>
+                            <div class="card-content">
+                                <h3>传统戏曲</h3>
+                                <p>京剧、昆曲等传统戏曲是中华文化的重要组成部分，通过唱、念、做、打的艺术形式，展现了丰富的历史故事和人物形象。</p>
+                                <div class="card-tags">
+                                    <span class="tag">戏曲</span>
+                                    <span class="tag">表演</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/literature4.png" alt="绘画">
+                            </div>
+                            <div class="card-content">
+                                <h3>国画艺术</h3>
+                                <p>中国画以其独特的笔墨技法和意境表达，在世界艺术史上占有重要地位。从山水画到花鸟画，每一幅作品都体现了中国文人的精神追求。</p>
+                                <div class="card-tags">
+                                    <span class="tag">绘画</span>
+                                    <span class="tag">意境</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="philosophy" class="tab-panel">
+                    <div class="knowledge-grid">
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/philosophy1.png" alt="孔子">
+                            </div>
+                            <div class="card-content">
+                                <h3>儒家思想</h3>
+                                <p>儒家思想强调仁、义、礼、智、信，对中华文化产生了深远影响，至今仍具有重要的现实意义。孔子的教育思想和道德观念深深影响着中华民族。</p>
+                                <div class="card-tags">
+                                    <span class="tag">儒家</span>
+                                    <span class="tag">哲学</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/philosophy2.png" alt="老子">
+                            </div>
+                            <div class="card-content">
+                                <h3>道家思想</h3>
+                                <p>道家思想主张道法自然、无为而治，为中华文化提供了独特的哲学视角和人生智慧。老子的《道德经》至今仍被世人传颂。</p>
+                                <div class="card-tags">
+                                    <span class="tag">道家</span>
+                                    <span class="tag">哲学</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/philosophy3.png" alt="佛教">
+                            </div>
+                            <div class="card-content">
+                                <h3>佛教文化</h3>
+                                <p>佛教自印度传入中国后，与中华文化深度融合，形成了具有中国特色的佛教文化，对中国的哲学、文学、艺术产生了深远影响。</p>
+                                <div class="card-tags">
+                                    <span class="tag">佛教</span>
+                                    <span class="tag">文化</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/philosophy4.png" alt="易经">
+                            </div>
+                            <div class="card-content">
+                                <h3>易经智慧</h3>
+                                <p>《易经》是中华文化的源头之一，通过八卦和六十四卦的符号系统，揭示了宇宙万物的变化规律，为中华哲学提供了重要的理论基础。</p>
+                                <div class="card-tags">
+                                    <span class="tag">易经</span>
+                                    <span class="tag">智慧</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div id="festivals" class="tab-panel">
+                    <div class="knowledge-grid">
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/festival1.png" alt="春节">
+                            </div>
+                            <div class="card-content">
+                                <h3>春节</h3>
+                                <p>春节是中华民族最重要的传统节日，象征着新的开始和家庭团聚。通过贴春联、放鞭炮、吃饺子等习俗，体现了深厚的文化内涵。</p>
+                                <div class="card-tags">
+                                    <span class="tag">春节</span>
+                                    <span class="tag">节日</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/festival2.png" alt="中秋节">
+                            </div>
+                            <div class="card-content">
+                                <h3>中秋节</h3>
+                                <p>中秋节是团圆的象征，通过赏月、吃月饼等习俗，体现了中华民族对家庭和睦的向往和对美好生活的追求。</p>
+                                <div class="card-tags">
+                                    <span class="tag">中秋</span>
+                                    <span class="tag">团圆</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/festival3.png" alt="端午节">
+                            </div>
+                            <div class="card-content">
+                                <h3>端午节</h3>
+                                <p>端午节是为了纪念屈原而设立的节日，通过吃粽子、赛龙舟等习俗，体现了中华民族的爱国情怀和传统文化精神。</p>
+                                <div class="card-tags">
+                                    <span class="tag">端午</span>
+                                    <span class="tag">纪念</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="knowledge-card">
+                            <div class="card-image">
+                                <img src="../images/festival4.png" alt="清明节">
+                            </div>
+                            <div class="card-content">
+                                <h3>清明节</h3>
+                                <p>清明节是祭祖扫墓的节日，体现了中华民族对祖先的敬仰和对生命的尊重。通过踏青、放风筝等活动，感受春天的美好。</p>
+                                <div class="card-tags">
+                                    <span class="tag">清明</span>
+                                    <span class="tag">祭祖</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>中华文化</h3>
+                    <p>传承千年智慧，弘扬民族精神</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <ul>
+                        <li><a href="knowledge.html"></a></li>
+                        <li><a href="quiz.html"></a></li>
+                        <li><a href="checkin.html"></a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="knowledge.html">知识普及</a></li>
+                        <li><a href="quiz.html">问答答题</a></li>
+                        <li><a href="checkin.html">签到积分</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 中华优秀传统文化网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/animations.js"></script>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>签到积分 - 中华优秀传统文化</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-yin-yang"></i>
+                <span>中华文化</span>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="index.html" class="nav-link">首页</a>
+                </li>
+                <li class="nav-item">
+                    <a href="knowledge.html" class="nav-link">知识普及</a>
+                </li>
+                <li class="nav-item">
+                    <a href="quiz.html" class="nav-link">问答答题</a>
+                </li>
+                <li class="nav-item">
+                    <a href="checkin.html" class="nav-link active">签到积分</a>
+                </li>
+
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 签到积分区域 -->
+    <section id="checkin" class="checkin-section" style="margin-top: 70px; min-height: calc(100vh - 70px);">
+        <div class="container">
+            <h2 class="section-title">签到积分</h2>
+            <div class="decorative-border">
+                <div class="border-left"></div>
+                <div class="border-center">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <div class="border-right"></div>
+            </div>
+            <div class="checkin-container">
+                <div class="checkin-card">
+                    <div class="checkin-header">
+                        <h3>每日签到</h3>
+                        <div class="user-info">
+                            <div class="avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="user-details">
+                                <span class="username">文化爱好者</span>
+                                <span class="user-level">等级 1</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="checkin-calendar">
+                        <div class="calendar-header">
+                            <button class="calendar-btn" onclick="changeMonth(-1)">
+                                <i class="fas fa-chevron-left"></i>
+                            </button>
+                            <h4 id="current-month">2024年1月</h4>
+                            <button class="calendar-btn" onclick="changeMonth(1)">
+                                <i class="fas fa-chevron-right"></i>
+                            </button>
+                        </div>
+                        <div class="calendar-grid" id="calendar-grid">
+                            <!-- 日历将通过JavaScript动态生成 -->
+                        </div>
+                    </div>
+                    <div class="checkin-actions">
+                        <button class="checkin-btn" id="checkin-btn" onclick="checkIn()">
+                            <i class="fas fa-calendar-check"></i>
+                            今日签到
+                        </button>
+                        <div class="checkin-stats">
+                            <div class="stat-item">
+                                <span class="stat-value" id="total-days">0</span>
+                                <span class="stat-label">连续签到</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-value" id="total-points">0</span>
+                                <span class="stat-label">总积分</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="rewards-section">
+                    <h3>积分商城</h3>
+                    <div class="rewards-grid">
+                        <div class="reward-item">
+                            <div class="reward-icon">
+                                <i class="fas fa-book"></i>
+                            </div>
+                            <h4>文化书籍</h4>
+                            <p>100积分</p>
+                            <button class="reward-btn" onclick="exchangeReward(100, '文化书籍')">兑换</button>
+                        </div>
+                        <div class="reward-item">
+                            <div class="reward-icon">
+                                <i class="fas fa-gift"></i>
+                            </div>
+                            <h4>精美礼品</h4>
+                            <p>500积分</p>
+                            <button class="reward-btn" onclick="exchangeReward(500, '精美礼品')">兑换</button>
+                        </div>
+                        <div class="reward-item">
+                            <div class="reward-icon">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                            <h4>专属徽章</h4>
+                            <p>1000积分</p>
+                            <button class="reward-btn" onclick="exchangeReward(1000, '专属徽章')">兑换</button>
+                        </div>
+                        <div class="reward-item">
+                            <div class="reward-icon">
+                                <i class="fas fa-crown"></i>
+                            </div>
+                            <h4>VIP特权</h4>
+                            <p>2000积分</p>
+                            <button class="reward-btn" onclick="exchangeReward(2000, 'VIP特权')">兑换</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>中华文化</h3>
+                    <p>传承千年智慧，弘扬民族精神</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <ul>
+                        <li><a href="knowledge.html"></a></li>
+                        <li><a href="quiz.html"></a></li>
+                        <li><a href="checkin.html"></a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="knowledge.html">知识普及</a></li>
+                        <li><a href="quiz.html">问答答题</a></li>
+                        <li><a href="checkin.html">签到积分</a></li>
+                    </ul>
+                </div>
+
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 中华优秀传统文化网站. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button class="back-to-top" id="back-to-top" onclick="scrollToTop()">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/checkin.js"></script>
+    <script src="../js/animations.js"></script>
+</body>
+</html>
